@@ -1,0 +1,14 @@
+[project]
+name = "gengeo"
+version = "0.1.0"
+description = "Agentic RAG for geotechnical engineering documents, with a rubric-based evaluation harness"
+requires-python = ">=3.10"
+dependencies = ["fastapi>=0.110", "uvicorn>=0.29", "pydantic>=2", "httpx>=0.27", "python-dotenv>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pypdf>=5", "openpyxl>=3.1"]
+documents = ["pypdf>=5", "openpyxl>=3.1"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
